@@ -1,0 +1,12 @@
+a=10==10
+b=10>9
+c=10<9
+d=50 
+e=-50
+f=[1,2,-3,-4]
+print(bool(a))
+print(bool(b))
+print(bool(c))
+print(bool(d))
+print(bool(e))
+print(bool(f))
